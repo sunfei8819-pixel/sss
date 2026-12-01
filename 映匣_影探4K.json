@@ -1,0 +1,19 @@
+{
+  "sites": [
+    {
+      "key": "yingtan4k",
+      "name": "影探4K",
+      "type": 3,
+      "api": "./映匣_影探4K.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": ""
+    }
+  ],
+  "lives": [],
+  "parses": [],
+  "flags": [],
+  "ijk": [],
+  "ads": []
+}
